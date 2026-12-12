@@ -53,3 +53,4 @@ gsettings set org.gnome.desktop.peripherals.keyboard delay 250
 gsettings set org.gnome.desktop.peripherals.keyboard repeat-interval 20
 ```
 
+My hyprland config is also pretty vanilla since I'm learning it.
