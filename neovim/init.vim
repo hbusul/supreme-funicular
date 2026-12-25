@@ -141,7 +141,17 @@ Plug 'vim-airline/vim-airline'
 Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
 Plug 'junegunn/fzf.vim'
 Plug 'mustache/vim-mustache-handlebars'
+Plug 'folke/snacks.nvim'
 call plug#end()
 
 syntax on
 colorscheme ayu
+
+lua << EOF
+require("snacks").setup({
+  image = {
+    enabled = true,
+    formats = { "png" },
+  },
+})
+EOF
